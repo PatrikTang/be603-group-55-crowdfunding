@@ -1,0 +1,17 @@
+# Local course data and submission materials
+data/
+*.csv
+*.xlsx
+*.pdf
+*.pptx
+*working copy*.ipynb
+
+# Local environments and editor files
+.venv/
+.env
+.env.*
+.ipynb_checkpoints/
+__pycache__/
+.DS_Store
+.vscode/
+.idea/
