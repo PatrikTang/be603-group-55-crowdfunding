@@ -5,6 +5,7 @@ data/
 *.pdf
 *.pptx
 *working copy*.ipynb
+Global-Challenges-*
 
 # Local environments and editor files
 .venv/
